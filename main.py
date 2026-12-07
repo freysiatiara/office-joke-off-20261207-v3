@@ -9,10 +9,17 @@ Stdlib only. Deterministic: the same bytes on every run.
 
 import os
 
-JOKE = (
-    "The office plant died, and HR sent a condolence email with a link "
-    "to the wellness portal, but bereavement leave was denied."
+SEGMENTS = (
+    "The office plant died, and HR sent a condolence email with a link ",
+    "to the wellness portal, but bereavement leave was denied.",
 )
+
+
+def build_entry():
+    return "".join(SEGMENTS)
+
+
+JOKE = build_entry()
 
 
 def resolve_output_path():
